@@ -1,4 +1,4 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,50:7C3AED,100:050505&height=220&section=header&text=Igor%20Basgal&fontSize=52&fontColor=FFFFFF&animation=fadeIn&fontAlignY=36&desc=Founder%20%26%20Developer%20at%20Basvyon&descAlignY=57&descSize=18" alt="Igor Basgal — Founder and Developer at Basvyon" />
+<img width="100%" src="./assets/profile-header.svg" alt="Igor Basgal — Founder and Developer at Basvyon" />
 
 <p align="center">
   <a href="https://git.io/typing-svg">
@@ -55,20 +55,15 @@
 
 </div>
 
-## GitHub analytics
+## Current focus
 
-<div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=igorbasgalz&show_icons=true&hide_border=true&bg_color=0D1117&title_color=8B5CF6&icon_color=A78BFA&text_color=C9D1D9&ring_color=7C3AED" alt="Igor's GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=igorbasgalz&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=8B5CF6&text_color=C9D1D9" alt="Most used languages" />
-</div>
+<p align="center">
+  <img src="https://img.shields.io/badge/BUILDING-BASVYON-7C3AED?style=for-the-badge&labelColor=111111" alt="Building Basvyon" />
+  <img src="https://img.shields.io/badge/FOCUS-DIGITAL%20PRODUCTS-7C3AED?style=for-the-badge&labelColor=111111" alt="Focused on digital products" />
+  <img src="https://img.shields.io/badge/STACK-NEXT.JS%20%2B%20TYPESCRIPT-7C3AED?style=for-the-badge&labelColor=111111" alt="Next.js and TypeScript" />
+</p>
 
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=igorbasgalz&theme=transparent&hide_border=true&ring=8B5CF6&fire=A78BFA&currStreakLabel=C4B5FD&sideLabels=C9D1D9&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub contribution streak" />
-</div>
-
-<div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=igorbasgalz&theme=github_dark" alt="GitHub profile summary" />
-</div>
+> GitHub already displays the native contribution calendar below this README. I keep the profile itself focused on work, products and real capabilities.
 
 ## Let’s build something useful
 
@@ -78,4 +73,4 @@
   <a href="https://basvyon.com.br"><strong>Start a project with Basvyon →</strong></a>
 </p>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,50:7C3AED,100:050505&height=120&section=footer" alt="Violet wave footer" />
+<img width="100%" src="./assets/profile-footer.svg" alt="Strategy, design and engineering" />
