@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-labelledby="title desc">
+  <title id="title">Igor Basgal</title>
+  <desc id="desc">Founder and developer at Basvyon</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#060608"/>
+      <stop offset="0.55" stop-color="#0B0910"/>
+      <stop offset="1" stop-color="#050506"/>
+    </linearGradient>
+    <linearGradient id="violet" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7C3AED"/>
+      <stop offset="1" stop-color="#A78BFA"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#7C3AED" stop-opacity=".42"/>
+      <stop offset=".55" stop-color="#7C3AED" stop-opacity=".12"/>
+      <stop offset="1" stop-color="#7C3AED" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse">
+      <path d="M42 0H0V42" fill="none" stroke="#FFFFFF" stroke-opacity=".045"/>
+    </pattern>
+    <filter id="softGlow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+    <clipPath id="frame">
+      <rect width="1280" height="360" rx="24"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1280" height="360" fill="url(#background)"/>
+    <rect width="1280" height="360" fill="url(#grid)"/>
+    <circle cx="1060" cy="168" r="280" fill="url(#glow)"/>
+    <circle cx="1080" cy="180" r="112" fill="none" stroke="#8B5CF6" stroke-opacity=".28"/>
+    <circle cx="1080" cy="180" r="76" fill="none" stroke="#A78BFA" stroke-opacity=".42"/>
+    <circle cx="1080" cy="180" r="34" fill="#7C3AED" fill-opacity=".15" stroke="#C4B5FD" stroke-opacity=".72"/>
+    <circle cx="1080" cy="180" r="10" fill="#A78BFA"/>
+    <path d="M925 180H1234M1080 25V335" stroke="#A78BFA" stroke-opacity=".13"/>
+    <path d="M976 76L1184 284M1184 76L976 284" stroke="#A78BFA" stroke-opacity=".08"/>
+    <circle cx="1178" cy="108" r="42" fill="#7C3AED" fill-opacity=".22" filter="url(#softGlow)"/>
+
+    <g transform="translate(64 42)">
+      <rect width="154" height="34" rx="17" fill="#7C3AED" fill-opacity=".14" stroke="#8B5CF6" stroke-opacity=".55"/>
+      <circle cx="21" cy="17" r="5" fill="#A78BFA"/>
+      <text x="37" y="22" fill="#DDD6FE" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="2.2">BASVYON</text>
+    </g>
+
+    <text x="64" y="176" fill="#F8FAFC" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="70" font-weight="800" letter-spacing="-2">
+      IGOR <tspan fill="url(#violet)">BASGAL</tspan>
+    </text>
+    <text x="67" y="218" fill="#C4B5FD" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="19" font-weight="600" letter-spacing="3">FOUNDER &amp; DEVELOPER</text>
+    <text x="67" y="258" fill="#9CA3AF" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="17">Building digital products with strategy, design and engineering.</text>
+
+    <g transform="translate(64 298)" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="1.5">
+      <text fill="#8B949E">NEXT.JS</text>
+      <circle cx="76" cy="-4" r="2" fill="#7C3AED"/>
+      <text x="91" fill="#8B949E">TYPESCRIPT</text>
+      <circle cx="194" cy="-4" r="2" fill="#7C3AED"/>
+      <text x="209" fill="#8B949E">NODE.JS</text>
+      <circle cx="285" cy="-4" r="2" fill="#7C3AED"/>
+      <text x="300" fill="#8B949E">SUPABASE</text>
+    </g>
+
+    <rect x="0" y="356" width="1280" height="4" fill="url(#violet)"/>
+  </g>
+</svg>
